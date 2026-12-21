@@ -1,18 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=220&amp;section=header&amp;text=BRUNO%20NUNES&amp;fontSize=55&amp;fontColor=00F5D4&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Redes%20%7C%20Infraestrutura%20%7C%20Ciberseguran%C3%A7a&amp;descAlignY=58&amp;descSize=18&amp;descColor=8fd3ff" width="100%" alt="Bruno Nunes · Redes, Infraestrutura e Cibersegurança" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1020,55:172442,100:245153&amp;height=220&amp;section=header&amp;text=BRUNO%20NUNES&amp;fontSize=55&amp;fontColor=00F5D4&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=CYBERSECURITY%20%7C%20SOC%20%7C%20NETWORK%20DEFENSE&amp;descAlignY=58&amp;descSize=18&amp;descColor=8fd3ff" width="100%" alt="Bruno Nunes · Cybersecurity, SOC e defesa de redes" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=580&amp;lines=redes+e+diagn%C3%B3stico;IPv4%2C+IPv6+e+VLANs;monitoramento+e+triagem+SOC" alt="Redes e diagnóstico; IPv4, IPv6 e VLANs; monitoramento e triagem SOC" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=580&amp;lines=Blue+Team+%2F+triagem+SOC;Defesa+de+redes+%2F+IPv4+e+IPv6;Monitoramento+%2F+diagn%C3%B3stico" alt="Blue Team, triagem SOC, defesa de redes, monitoramento e diagnóstico" />
+
+**Cybersecurity · SOC N1 · Defesa de redes**
 
 </div>
 
 ## `> whoami`
 
-Sou Bruno Nunes, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, atendendo usuários e investigando problemas de hardware e conectividade. Em São Paulo, sigo estudando infraestrutura e segurança da informação, com interesse em suporte a redes, NOC e SOC.
+Sou Bruno Nunes, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, atendendo usuários e investigando problemas de hardware e conectividade. Meu foco de estudo é cibersegurança defensiva, com interesse em SOC N1, monitoramento e segurança de redes.
 
-Aqui documento o caminho de um chamado ao teste de validação. Nos laboratórios de redes, desenho a topologia, explico os endereços e registro o que se espera de cada teste. Em segurança, pratico como ligar um alerta às evidências e decidir o que investigar.
+Nos laboratórios, registro a hipótese, o teste e o que a evidência permite concluir. Em redes, pratico segmentação, conectividade e recuperação de enlaces. No SOC, uso logs sintéticos para correlacionar eventos e justificar uma triagem.
 
-## Laboratórios em destaque
+## `> labs --blue-team`
 
 | Projeto | O que dá para praticar |
 | --- | --- |
