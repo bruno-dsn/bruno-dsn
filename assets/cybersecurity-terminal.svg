@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="terminal-title terminal-desc">
+  <title id="terminal-title">Cybersecurity, Bruno Nunes</title>
+  <desc id="terminal-desc">Painel escuro de terminal com foco em defesa cibernética, SOC e segurança de redes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="950" y2="308" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a111a"/>
+      <stop offset="1" stop-color="#14252d"/>
+    </linearGradient>
+    <pattern id="lines" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 H 0 V 36" fill="none" stroke="#79d8bb" stroke-opacity=".075"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="306" rx="20" fill="url(#bg)" stroke="#2c665e" stroke-width="2"/>
+  <path d="M20 1h920a19 19 0 0 1 19 19v31H1V20A19 19 0 0 1 20 1Z" fill="#151f2a"/>
+  <path d="M1 51h958" stroke="#2c665e"/>
+  <circle cx="27" cy="26" r="5" fill="#fc7b82"/>
+  <circle cx="45" cy="26" r="5" fill="#f2bd6e"/>
+  <circle cx="63" cy="26" r="5" fill="#56dfad"/>
+  <text x="88" y="31" fill="#a4bec1" font-family="Consolas, Liberation Mono, monospace" font-size="13">bruno-dsn / portfolio</text>
+
+  <rect x="580" y="53" width="359" height="233" fill="url(#lines)"/>
+  <g fill="none" stroke="#4ee5b8" stroke-width="1.5" opacity=".68">
+    <path d="M683 176h66l47-59h76M749 176l54 53h69M749 176h105"/>
+    <circle cx="683" cy="176" r="9"/>
+    <circle cx="749" cy="176" r="5"/>
+    <circle cx="881" cy="117" r="9"/>
+    <circle cx="863" cy="176" r="9"/>
+    <circle cx="881" cy="229" r="9"/>
+  </g>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text x="37" y="106" fill="#4ee5b8" font-size="17">$ whoami</text>
+    <text x="36" y="164" fill="#e5faf4" font-size="56" font-weight="700">CYBERSECURITY</text>
+    <text x="38" y="201" fill="#86e9cc" font-size="22">Defesa cibernética · Blue Team · SOC</text>
+    <text x="38" y="250" fill="#d7e7ec" font-size="21" font-weight="700">Bruno Nunes</text>
+    <text x="38" y="274" fill="#a4bec1" font-size="15">Redes · Infraestrutura · Monitoramento</text>
+  </g>
+</svg>

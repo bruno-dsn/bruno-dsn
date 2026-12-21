@@ -1,42 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1020,55:172442,100:245153&amp;height=220&amp;section=header&amp;text=BRUNO%20NUNES&amp;fontSize=55&amp;fontColor=00F5D4&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=CYBERSECURITY%20%7C%20SOC%20%7C%20NETWORK%20DEFENSE&amp;descAlignY=58&amp;descSize=18&amp;descColor=8fd3ff" width="100%" alt="Bruno Nunes · Cybersecurity, SOC e defesa de redes" />
+<img src="assets/cybersecurity-terminal.svg" width="100%" alt="Cybersecurity: defesa cibernética, Blue Team e SOC. Bruno Nunes, redes, infraestrutura e monitoramento." />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=800&amp;color=00F5D4&amp;center=true&amp;vCenter=true&amp;width=580&amp;lines=Blue+Team+%2F+triagem+SOC;Defesa+de+redes+%2F+IPv4+e+IPv6;Monitoramento+%2F+diagn%C3%B3stico" alt="Blue Team, triagem SOC, defesa de redes, monitoramento e diagnóstico" />
-
-**Cybersecurity · SOC N1 · Defesa de redes**
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2900&amp;pause=1000&amp;color=4EE5B8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=SOC+N1+%2F+triagem+de+alertas;Defesa+de+redes+%2F+segmenta%C3%A7%C3%A3o;Infraestrutura+%2F+diagn%C3%B3stico+e+monitoramento" alt="Triagem de alertas, segmentação e monitoramento" />
 
 </div>
 
 ## `> whoami`
 
-Sou Bruno Nunes, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, atendendo usuários e investigando problemas de hardware e conectividade. Meu foco de estudo é cibersegurança defensiva, com interesse em SOC N1, monitoramento e segurança de redes.
+Sou Bruno Nunes, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, investigando falhas de hardware e conectividade e acompanhando chamados. Hoje direciono meus estudos para defesa cibernética, com interesse em SOC N1, Blue Team e segurança de redes.
 
-Nos laboratórios, registro a hipótese, o teste e o que a evidência permite concluir. Em redes, pratico segmentação, conectividade e recuperação de enlaces. No SOC, uso logs sintéticos para correlacionar eventos e justificar uma triagem.
+Nos projetos abaixo, começo por um problema concreto, explico as decisões e registro como validar cada hipótese. Os painéis em Streamlit permitem mudar uma condição por vez e observar o resultado esperado.
 
-## `> labs --blue-team`
+## `> ls laboratorios/`
 
-| Projeto | O que dá para praticar |
+| Projeto | O que investigar |
 | --- | --- |
-| [Rede residencial com Wi-Fi de visitantes](https://github.com/bruno-dsn/rede-em-movimento/tree/main/labs/portfolio/01-rede-residencial) | VLANs, DHCPv4, SLAAC e isolamento entre redes |
-| [Empresa média com quatro VLANs](https://github.com/bruno-dsn/rede-em-movimento/tree/main/labs/portfolio/02-empresa-media) | Trunks, roteamento entre VLANs e acesso ao portal interno |
-| [Matriz e filial com caminho redundante](https://github.com/bruno-dsn/rede-em-movimento/tree/main/labs/portfolio/03-campus-redundante) | OSPFv2, rotas de reserva em IPv6 e falha de enlace |
-| [SOC N1 com logs sintéticos](https://github.com/bruno-dsn/rede-em-movimento/tree/main/labs/portfolio/04-soc-logs) | Correlação de autenticação, análise de falsos positivos e triagem |
+| [SOC N1 · Triagem de logs](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | Quais eventos sustentam um alerta? Correlacione autenticações sintéticas, confira a linha do tempo e registre a triagem. |
+| [Rede residencial · Defesa do Wi-Fi](https://github.com/bruno-dsn/packet-tracer-rede-residencial) | O visitante alcança o gateway e fica isolado da rede principal em IPv4 e IPv6? |
+| [Empresa segmentada · VLAN, DNS e ACL](https://github.com/bruno-dsn/packet-tracer-empresa-segmentada) | A falha está no enlace, na política de acesso, no DNS ou no serviço HTTP? |
+| [Campus redundante · Continuidade](https://github.com/bruno-dsn/packet-tracer-campus-redundante) | Como o caminho muda após a perda de um enlace com OSPFv2 e rotas IPv6 de reserva? |
 
-Os três projetos de rede têm [diagramas, configurações IOS e roteiro para o Packet Tracer](https://github.com/bruno-dsn/rede-em-movimento/tree/main/labs/portfolio). O laboratório SOC roda localmente em Python. O [Rede em Movimento](https://github.com/bruno-dsn/rede-em-movimento) também reúne exercícios interativos de sub-redes, camadas OSI e diagnóstico.
+Os laboratórios de rede incluem topologias, arquivos IOS e roteiros para o Packet Tracer. Para exercícios sobre camadas OSI, sub-redes e diagnóstico, veja também [Rede em Movimento](https://github.com/bruno-dsn/rede-em-movimento).
 
-## O que estudo
+## `> estudos --atuais`
 
-<p>
-  <img src="https://img.shields.io/badge/TCP%2FIP-203a43?style=flat-square" alt="TCP/IP" />
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square" alt="Cisco Packet Tracer" />
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square" alt="MikroTik" />
-  <img src="https://img.shields.io/badge/Linux-293239?style=flat-square" alt="Linux" />
-  <img src="https://img.shields.io/badge/Zabbix-D40000?style=flat-square" alt="Zabbix" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" />
-</p>
-
+**Segurança:** triagem, logs, defesa de redes e resposta a incidentes em exercícios.  
+**Infraestrutura:** TCP/IP, VLANs, roteamento, Linux, Cisco, MikroTik, Zabbix e Grafana.  
 **Cursos Cisco concluídos:** Introduction to Cybersecurity e Python Essentials 1.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2c5364,50:203a43,100:0f2027&amp;height=90&amp;section=footer" width="100%" alt="" />
