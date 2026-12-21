@@ -16,22 +16,24 @@
   <circle cx="27" cy="26" r="5" fill="#fc7b82"/>
   <circle cx="45" cy="26" r="5" fill="#f2bd6e"/>
   <circle cx="63" cy="26" r="5" fill="#56dfad"/>
-  <text x="88" y="31" fill="#a4bec1" font-family="Consolas, Liberation Mono, monospace" font-size="13">bruno-dsn / portfolio</text>
+  <text x="88" y="31" fill="#a4bec1" font-family="Consolas, Liberation Mono, monospace" font-size="17">bruno-dsn@blue-team ~ $</text>
 
-  <rect x="580" y="53" width="359" height="233" fill="url(#lines)"/>
-  <g fill="none" stroke="#4ee5b8" stroke-width="1.5" opacity=".68">
-    <path d="M683 176h66l47-59h76M749 176l54 53h69M749 176h105"/>
-    <circle cx="683" cy="176" r="9"/>
-    <circle cx="749" cy="176" r="5"/>
-    <circle cx="881" cy="117" r="9"/>
-    <circle cx="863" cy="176" r="9"/>
-    <circle cx="881" cy="229" r="9"/>
-  </g>
+<rect x="574" y="72" width="358" height="212" rx="16" fill="#071722" stroke="#275262"/>
+<rect x="574" y="72" width="358" height="212" fill="url(#lines)"/>
+<g font-family="Liberation Mono,monospace" font-size="18" fill="#66f5cd">
+<text x="598" y="108">SOC N1  /  LOG SINTÉTICO</text>
+<text x="598" y="141" fill="#c0d7e0">12:00 → 12:10 UTC</text>
+<path d="M602 178H902" stroke="#7797a4" stroke-width="3"/>
+<g fill="#ffbc79"><circle cx="602" cy="178" r="7"/><circle cx="662" cy="178" r="7"/><circle cx="692" cy="178" r="7"/><circle cx="722" cy="178" r="7"/><circle cx="842" cy="178" r="7"/></g>
+<circle cx="902" cy="178" r="9"/><circle cx="902" cy="178" r="16" fill="none" stroke="#60f5cd"/>
+<text x="598" y="219" fill="#ffbc79">5 falhas<tspan dx="66" fill="#60f5cd">1 sucesso</tspan></text>
+<text x="598" y="259" fill="#effaff" font-size="20">› Revisar contexto</text>
+</g>
   <g font-family="Consolas, Liberation Mono, monospace">
-    <text x="37" y="106" fill="#4ee5b8" font-size="17">$ whoami</text>
-    <text x="36" y="164" fill="#e5faf4" font-size="56" font-weight="700">CYBERSECURITY</text>
+    <text x="37" y="106" fill="#4ee5b8" font-size="17">> defesa / laboratório</text>
+    <text x="36" y="164" fill="#e5faf4" font-size="62" font-weight="700">CYBERSECURITY</text>
     <text x="38" y="201" fill="#86e9cc" font-size="22">Defesa cibernética · Blue Team · SOC</text>
-    <text x="38" y="250" fill="#d7e7ec" font-size="21" font-weight="700">Bruno Nunes</text>
-    <text x="38" y="274" fill="#a4bec1" font-size="15">Redes · Infraestrutura · Monitoramento</text>
+    <text x="38" y="250" fill="#d7e7ec" font-size="24" font-weight="700">Bruno Nunes</text>
+    <text x="38" y="274" fill="#a4bec1" font-size="19">Redes · Infraestrutura · Monitoramento</text>
   </g>
 </svg>

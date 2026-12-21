@@ -6,22 +6,33 @@
 
 </div>
 
-## `> whoami`
+## Cybersecurity · Defesa Cibernética, Blue Team e SOC
 
-Sou Bruno Nunes, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, investigando falhas de hardware e conectividade e acompanhando chamados. Hoje direciono meus estudos para defesa cibernética, com interesse em SOC N1, Blue Team e segurança de redes.
+Sou **Bruno Nunes**, formado em Redes de Computadores. Trabalhei com suporte no Brasil e em Portugal. Quando um usuário diz que o portal caiu, minha primeira pergunta é o que ainda funciona. Nos meus estudos de defesa cibernética, aplico o mesmo raciocínio a alertas de autenticação, redes e infraestrutura.
 
-Nos projetos abaixo, começo por um problema concreto, explico as decisões e registro como validar cada hipótese. Os painéis em Streamlit permitem mudar uma condição por vez e observar o resultado esperado.
+### `01 / investigar`  ·  [SOC N1](https://github.com/bruno-dsn/soc-n1-triagem-de-logs)
 
-## `> ls laboratorios/`
+**Cinco falhas e um sucesso em dez minutos. Você escalaria o caso?** Compare um dispositivo desconhecido com uma manutenção prevista, confira os IDs e registre uma decisão. A contenção é simulada e reversível.
 
-| Projeto | O que investigar |
+[![Triagem SOC com seis eventos sintéticos e um dispositivo novo](https://raw.githubusercontent.com/bruno-dsn/soc-n1-triagem-de-logs/main/SOC.png)](https://github.com/bruno-dsn/soc-n1-triagem-de-logs)
+
+### `02 / monitorar`  ·  [Saúde de TI para pequenas empresas](https://github.com/bruno-dsn/painel-saude-ti-pme)
+
+O portal continua disponível com apenas 5% de disco livre. Ajuste a janela do alerta e veja por que uma leitura antiga não garante que o equipamento esteja saudável. [Ver painel](https://github.com/bruno-dsn/painel-saude-ti-pme/blob/main/Saude.png)
+
+### `03 / praticar`  ·  [Trilha de redes e cibersegurança](https://github.com/bruno-dsn/trilha-redes-cybersecurity)
+
+Dez exercícios conectados pela empresa fictícia Aurora. Mude uma condição, registre sua hipótese, confira a explicação e exporte o caderno.
+
+### `04 / diagnosticar`  ·  Redes e infraestrutura
+
+| Laboratório | Pergunta de teste |
 | --- | --- |
-| [SOC N1 · Triagem de logs](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | Quais eventos sustentam um alerta? Correlacione autenticações sintéticas, confira a linha do tempo e registre a triagem. |
 | [Rede residencial · Defesa do Wi-Fi](https://github.com/bruno-dsn/packet-tracer-rede-residencial) | O visitante alcança o gateway e fica isolado da rede principal em IPv4 e IPv6? |
 | [Empresa segmentada · VLAN, DNS e ACL](https://github.com/bruno-dsn/packet-tracer-empresa-segmentada) | A falha está no enlace, na política de acesso, no DNS ou no serviço HTTP? |
 | [Campus redundante · Continuidade](https://github.com/bruno-dsn/packet-tracer-campus-redundante) | Como o caminho muda após a perda de um enlace com OSPFv2 e rotas IPv6 de reserva? |
 
-Os laboratórios de rede incluem topologias, arquivos IOS e roteiros para o Packet Tracer. Para exercícios sobre camadas OSI, sub-redes e diagnóstico, veja também [Rede em Movimento](https://github.com/bruno-dsn/rede-em-movimento).
+Os modelos foram testados no Streamlit. A validação no simulador Cisco está pendente. Os laboratórios de rede incluem topologias, arquivos IOS e roteiros para o Packet Tracer. Para exercícios sobre camadas OSI, sub-redes e diagnóstico, veja também [Rede em Movimento](https://github.com/bruno-dsn/rede-em-movimento).
 
 ## `> estudos --atuais`
 
