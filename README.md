@@ -1,33 +1,42 @@
-<img src="assets/cybersecurity-terminal.svg" alt="Cybersecurity • Bruno Nunes. Redes, sistemas e segurança da informação." width="100%">
+<img src="assets/cybersecurity-blue.jpg" width="100%" alt="Cybersecurity — Bruno Nunes">
 
-## `~/bruno` &nbsp; Do suporte à segurança cibernética
+# Segurança cibernética, redes e infraestrutura
 
-Sou **Bruno Nunes**, formado em Redes de Computadores. Trabalhei com suporte em Louveira e em Lisboa, onde também atendi pequenas empresas por conta própria. Hoje estudo segurança cibernética a partir de perguntas que fazem parte da rotina de TI. Quem precisa de acesso? O que os registros conseguem provar? Como verificar se um serviço voltou a funcionar?
+Sou **Bruno Nunes**, formado em Redes de Computadores, com experiência em suporte técnico no Brasil e em Portugal. Trabalhei com diagnóstico de falhas de conectividade, manutenção de equipamentos e atendimento a usuários e pequenas empresas.
 
-### `01` &nbsp; [Chamado 01 • O portal caiu](https://github.com/bruno-dsn/trilha-redes-cybersecurity)
+Neste portfólio, documento como investigo problemas de segurança e infraestrutura. Os laboratórios permitem alterar uma condição, comparar os resultados e entender quais evidências sustentam cada decisão.
 
-> Uma filial perdeu acesso ao portal. O DNS voltou, mas o navegador recebeu um 403. No mesmo período, surgiu um alerta de login. O que você verificaria primeiro?
+## Formação e desenvolvimento técnico
 
-[**Abrir o caso em PDF**](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.pdf) &nbsp; · &nbsp; [**Baixar o desafio em HTML**](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.html)
+Estou matriculado no tecnólogo em **Segurança Cibernética da Impacta**, com início previsto para fevereiro de 2027. Quero aprofundar meus conhecimentos em segurança de aplicações e ambientes em nuvem, análise forense digital, resposta a incidentes e gestão de riscos.
 
-Dez decisões com explicações e relatório local. Para experimentar, use **Download raw file** no arquivo HTML e abra a cópia no navegador. A [trilha em Streamlit](https://github.com/bruno-dsn/trilha-redes-cybersecurity) também permite mudar as condições de cada exercício.
+Meu plano é transformar os temas da graduação em projetos reproduzíveis. Para cada projeto, quero registrar a arquitetura, justificar as escolhas técnicas e mostrar como verifiquei se a solução funcionou.
 
-### `02` &nbsp; Investigações de laboratório
+**Cursos concluídos pela Cisco** &nbsp; · &nbsp; Introduction to Cybersecurity &nbsp; · &nbsp; Python Essentials 1
 
-| [Triagem de acessos](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | [Saúde da infraestrutura](https://github.com/bruno-dsn/painel-saude-ti-pme) |
+## Projetos em destaque
+
+### [Segurança cibernética aplicada · Chamado 01](https://github.com/bruno-dsn/trilha-redes-cybersecurity)
+
+Estudo de caso interativo sobre a indisponibilidade de um portal corporativo. O exercício reúne dez decisões sobre redes, sistemas, identidade, nuvem, análise de logs, vulnerabilidades, governança, automação, resposta a incidentes e segurança de IA.
+
+[Consultar o caso em PDF](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.pdf) &nbsp; · &nbsp; [Baixar o exercício em HTML](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.html)
+
+Para executar o desafio offline, selecione **Download raw file** e abra o arquivo HTML no navegador.
+
+| [Análise de logs de autenticação](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | [Monitoramento de infraestrutura](https://github.com/bruno-dsn/painel-saude-ti-pme) |
 |:---|:---|
-| [![Linha do tempo de logins fictícios](https://raw.githubusercontent.com/bruno-dsn/soc-n1-triagem-de-logs/main/SOC.png)](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | [![Servidor com pouco espaço livre](https://raw.githubusercontent.com/bruno-dsn/painel-saude-ti-pme/main/Saude.png)](https://github.com/bruno-dsn/painel-saude-ti-pme) |
-| Cinco falhas e um sucesso. Como uma manutenção muda a leitura do alerta? | Quatro serviços disponíveis e um disco quase cheio. Quando abrir um alerta? |
+| [![Linha do tempo de autenticações sintéticas](https://raw.githubusercontent.com/bruno-dsn/soc-n1-triagem-de-logs/main/SOC.png)](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | [![Painel de disponibilidade e capacidade de disco](https://raw.githubusercontent.com/bruno-dsn/painel-saude-ti-pme/main/Saude.png)](https://github.com/bruno-dsn/painel-saude-ti-pme) |
+| Correlação de eventos em Python, análise de dispositivos e simulação de contenção com reversão. | Inventário, disponibilidade de serviços e alertas que consideram a duração do problema e a validade das coletas. |
 
-### `03` &nbsp; Redes e continuidade
+## Arquitetura e segurança de redes
 
-- [**Residência**](https://github.com/bruno-dsn/packet-tracer-rede-residencial) · Separar visitantes da rede da casa em IPv4 e IPv6.
-- [**Empresa**](https://github.com/bruno-dsn/packet-tracer-empresa-segmentada) · Distinguir falhas de VLAN, resolução de nomes e serviço HTTP.
-- [**Campus**](https://github.com/bruno-dsn/packet-tracer-campus-redundante) · Comparar o caminho previsto com OSPFv2 e rotas IPv6 de reserva.
+| Laboratório | Decisão técnica | Conceitos |
+|:---|:---|:---|
+| [Rede residencial](https://github.com/bruno-dsn/packet-tracer-rede-residencial) | Isolar visitantes dos dispositivos internos | VLAN, ACL, IPv4 e IPv6 |
+| [Empresa segmentada](https://github.com/bruno-dsn/packet-tracer-empresa-segmentada) | Localizar falhas de acesso entre segmentos | 802.1Q, DNS e HTTP |
+| [Campus redundante](https://github.com/bruno-dsn/packet-tracer-campus-redundante) | Manter a comunicação entre matriz e filial após a perda de um enlace | OSPFv2 e rotas estáticas IPv6 |
 
-Os painéis usam cenários simulados. As topologias têm roteiros e configurações para validar no Cisco Packet Tracer. Para rever os fundamentos, veja [Rede em Movimento](https://github.com/bruno-dsn/rede-em-movimento).
+Os painéis em Streamlit usam cenários simulados. Os repositórios de redes incluem topologias, configurações IOS e roteiros de teste. A validação no Cisco Packet Tracer está pendente.
 
----
-
-**Cursos concluídos** · Cisco Introduction to Cybersecurity e Python Essentials 1  
-**Interesses** · Segurança da informação, infraestrutura, identidade, nuvem e resposta a incidentes
+[**Rede em Movimento**](https://github.com/bruno-dsn/rede-em-movimento) &nbsp; · &nbsp; Exercícios de fundamentos de redes e diagnóstico
