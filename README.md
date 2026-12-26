@@ -1,17 +1,20 @@
 <img src="assets/cybersecurity-blue.jpg" width="100%" alt="Cybersecurity — Bruno Nunes">
 
-Eu sou o **Bruno Nunes**, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, atendendo usuários e pequenas empresas. Hoje estudo **defesa cibernética** e busco minha primeira oportunidade na área.
+**Cibersegurança · Redes · Infraestrutura**  
+Formado em Redes de Computadores, trabalhei com suporte técnico no Brasil e em Portugal. Hoje busco minha primeira oportunidade em segurança cibernética.
 
-No suporte, uma pergunta que me ajuda é “O que mudou desde a última vez que funcionou?”. Levei essa forma de investigar para os meus estudos de segurança. Aqui compartilho os dados de cada exercício, o código e os testes que usei para conferir as respostas.
+Quando um usuário diz que “a rede caiu”, gosto de descobrir em qual etapa a comunicação parou. Nos meus laboratórios, sigo o caminho de uma consulta DNS, comparo eventos do Windows e escrevo pequenos programas em Python para conferir as hipóteses.
 
 [LinkedIn](https://www.linkedin.com/in/bruno-dsnunes/) &nbsp; · &nbsp; [Trilha interativa de estudos](https://github.com/bruno-dsn/trilha-redes-cybersecurity) &nbsp; · &nbsp; [Redes no Packet Tracer](#arquitetura-e-segurança-de-redes)
 
-## Laboratórios de cibersegurança
+## Duas investigações para começar
 
 | [Windows · Um alerta às 10h02](https://github.com/bruno-dsn/windows-alerta-4625) | [Redes · A resposta em 14 ms](https://github.com/bruno-dsn/wireshark-diagnostico-dns) |
 |:---|:---|
 | [![Falhas de autenticação em janela móvel](https://raw.githubusercontent.com/bruno-dsn/windows-alerta-4625/main/resultado.png)](https://github.com/bruno-dsn/windows-alerta-4625) | [![Comparação das respostas de DNS](https://raw.githubusercontent.com/bruno-dsn/wireshark-diagnostico-dns/main/resultado.png)](https://github.com/bruno-dsn/wireshark-diagnostico-dns) |
 | Cinco falhas atravessam a mudança de hora. Como contar a sequência inteira? | A consulta que falhou foi a mais rápida. A pista está em duas letras do nome. |
+
+## Laboratórios de cibersegurança
 
 | Projeto | Pergunta que guia a prática |
 |:---|:---|
@@ -37,6 +40,8 @@ Um portal corporativo ficou indisponível. O exercício propõe dez decisões so
 | Correlação de eventos em Python, análise de dispositivos e simulação de contenção com reversão. | Inventário, disponibilidade de serviços e alertas que consideram a duração do problema e a validade das coletas. |
 
 ## Arquitetura e segurança de redes
+
+[![Modelo de matriz e filial com tráfego pelo enlace de reserva](https://raw.githubusercontent.com/bruno-dsn/packet-tracer-campus-redundante/main/Campus-reserva.png)](https://github.com/bruno-dsn/packet-tracer-campus-redundante)
 
 | Laboratório | Decisão técnica | Conceitos |
 |:---|:---|:---|
