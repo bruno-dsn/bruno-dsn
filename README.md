@@ -1,28 +1,35 @@
 <img src="assets/cybersecurity-blue.jpg" width="100%" alt="Cybersecurity — Bruno Nunes">
 
-# Segurança cibernética, redes e infraestrutura
+Eu sou o **Bruno Nunes**, formado em Redes de Computadores. Trabalhei com suporte técnico no Brasil e em Portugal, atendendo usuários e pequenas empresas. Hoje estudo **defesa cibernética** e busco minha primeira oportunidade na área.
 
-Sou **Bruno Nunes**, formado em Redes de Computadores, com experiência em suporte técnico no Brasil e em Portugal. Trabalhei com diagnóstico de falhas de conectividade, manutenção de equipamentos e atendimento a usuários e pequenas empresas.
+No suporte, uma pergunta que me ajuda é “O que mudou desde a última vez que funcionou?”. Levei essa forma de investigar para os meus estudos de segurança. Aqui compartilho os dados de cada exercício, o código e os testes que usei para conferir as respostas.
 
-Neste portfólio, documento como investigo problemas de segurança e infraestrutura. Os laboratórios permitem alterar uma condição, comparar os resultados e entender quais evidências sustentam cada decisão.
+[LinkedIn](https://www.linkedin.com/in/bruno-dsnunes/) &nbsp; · &nbsp; [Trilha interativa de estudos](https://github.com/bruno-dsn/trilha-redes-cybersecurity) &nbsp; · &nbsp; [Redes no Packet Tracer](#arquitetura-e-segurança-de-redes)
 
-## Formação e desenvolvimento técnico
+## Laboratórios de cibersegurança
 
-Estou matriculado no tecnólogo em **Segurança Cibernética da Impacta**, com início previsto para fevereiro de 2027. Quero aprofundar meus conhecimentos em segurança de aplicações e ambientes em nuvem, análise forense digital, resposta a incidentes e gestão de riscos.
+| [Windows · Um alerta às 10h02](https://github.com/bruno-dsn/windows-alerta-4625) | [Redes · A resposta em 14 ms](https://github.com/bruno-dsn/wireshark-diagnostico-dns) |
+|:---|:---|
+| [![Falhas de autenticação em janela móvel](https://raw.githubusercontent.com/bruno-dsn/windows-alerta-4625/main/resultado.png)](https://github.com/bruno-dsn/windows-alerta-4625) | [![Comparação das respostas de DNS](https://raw.githubusercontent.com/bruno-dsn/wireshark-diagnostico-dns/main/resultado.png)](https://github.com/bruno-dsn/wireshark-diagnostico-dns) |
+| Cinco falhas atravessam a mudança de hora. Como contar a sequência inteira? | A consulta que falhou foi a mais rápida. A pista está em duas letras do nome. |
 
-Meu plano é transformar os temas da graduação em projetos reproduzíveis. Para cada projeto, quero registrar a arquitetura, justificar as escolhas técnicas e mostrar como verifiquei se a solução funcionou.
+| Projeto | Pergunta que guia a prática |
+|:---|:---|
+| 01 · [SIEM e coleta no Wazuh](https://github.com/bruno-dsn/wazuh-lab-de-logs) | Como diferenciar silêncio de uma fonte e ausência de alertas? |
+| 02 · [Windows e eventos 4625](https://github.com/bruno-dsn/windows-alerta-4625) | Quando vale investigar um sucesso depois de várias falhas? |
+| 03 · [Análise de phishing](https://github.com/bruno-dsn/phishing-analise-de-email) | O que os cabeçalhos e três links dizem sobre uma mensagem? |
+| 04 · [DNS no Wireshark](https://github.com/bruno-dsn/wireshark-diagnostico-dns) | Como investigar uma falha em seis quadros de uma captura? |
+| 05 · [OpenVAS e revisão de correções](https://github.com/bruno-dsn/openvas-revisao-de-correcoes) | Se o achado desapareceu, já posso encerrar o chamado? |
+| 06 · [Autorização em uma loja fictícia](https://github.com/bruno-dsn/juice-shop-controle-de-acesso) | Como permitir que cada cliente leia apenas os próprios pedidos? |
+| 07 · [Triagem de IPs em Python](https://github.com/bruno-dsn/python-triagem-de-ips) | Duas origens com cinco falhas merecem a mesma prioridade? |
 
-**Cursos concluídos pela Cisco** &nbsp; · &nbsp; Introduction to Cybersecurity &nbsp; · &nbsp; Python Essentials 1
+Os sete projetos usam dados de treino e incluem testes e capturas dos relatórios em Python. A coleta com agentes Wazuh ficou como prática guiada. O exercício de OpenVAS usa uma planilha simulada e o de autorização é um modelo independente inspirado no OWASP Juice Shop.
 
-## Projetos em destaque
+## Suporte e monitoramento
 
-### [Segurança cibernética aplicada · Chamado 01](https://github.com/bruno-dsn/trilha-redes-cybersecurity)
+[**Chamado 01**](https://github.com/bruno-dsn/trilha-redes-cybersecurity) &nbsp; · &nbsp; [Caso em PDF](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.pdf) &nbsp; · &nbsp; [Exercício em HTML](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.html)
 
-Estudo de caso interativo sobre a indisponibilidade de um portal corporativo. O exercício reúne dez decisões sobre redes, sistemas, identidade, nuvem, análise de logs, vulnerabilidades, governança, automação, resposta a incidentes e segurança de IA.
-
-[Consultar o caso em PDF](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.pdf) &nbsp; · &nbsp; [Baixar o exercício em HTML](https://github.com/bruno-dsn/trilha-redes-cybersecurity/blob/main/Chamado-01.html)
-
-Para executar o desafio offline, selecione **Download raw file** e abra o arquivo HTML no navegador.
+Um portal corporativo ficou indisponível. O exercício propõe dez decisões sobre conectividade, identidade, nuvem, logs e resposta a incidentes.
 
 | [Análise de logs de autenticação](https://github.com/bruno-dsn/soc-n1-triagem-de-logs) | [Monitoramento de infraestrutura](https://github.com/bruno-dsn/painel-saude-ti-pme) |
 |:---|:---|
@@ -40,3 +47,9 @@ Para executar o desafio offline, selecione **Download raw file** e abra o arquiv
 Os painéis em Streamlit usam cenários simulados. Os repositórios de redes incluem topologias, configurações IOS e roteiros de teste. A validação no Cisco Packet Tracer está pendente.
 
 [**Rede em Movimento**](https://github.com/bruno-dsn/rede-em-movimento) &nbsp; · &nbsp; Exercícios de fundamentos de redes e diagnóstico
+
+## Formação
+
+- **Redes de Computadores** · Faculdade Anhanguera, concluído em 2016.
+- **Segurança Cibernética** · Matrícula na Impacta, com início previsto para fevereiro de 2027. Quero aprofundar meus estudos em segurança de aplicações, nuvem, análise forense e gestão de riscos.
+- **Cisco** · Introduction to Cybersecurity e Python Essentials 1.
